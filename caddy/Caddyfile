@@ -7,6 +7,10 @@
 		reverse_proxy 127.0.0.1:8082
 	}
 
+	handle_path /app3* {
+		reverse_proxy 127.0.0.1:8083
+	}
+
 	handle {
 		respond "Not found" 404
 	}
