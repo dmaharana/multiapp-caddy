@@ -1,0 +1,13 @@
+:8080 {
+	handle_path /app1* {
+		reverse_proxy 127.0.0.1:8081
+	}
+
+	handle_path /app2* {
+		reverse_proxy 127.0.0.1:8082
+	}
+
+	handle {
+		respond "Not found" 404
+	}
+}
